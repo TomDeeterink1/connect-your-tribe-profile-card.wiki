@@ -1,0 +1,1 @@
+Welcome to the sprint 7 wiki
