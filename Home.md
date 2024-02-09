@@ -1,4 +1,4 @@
-## Welkom bij de wiki van mijn 2de profile card!
+# Welkom bij de wiki van mijn 2de profile card!
 
 ### Hieronder kan je navigeren door mijn wiki 🚗
 ***
