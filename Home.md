@@ -4,7 +4,7 @@
 ***
 
 [Iteraties per dag](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/wiki/Aanpassingen-per-dag)
-### ### ### 
+
 _Hier vindt je alle iteraties per dag dat ik gewerkt heb_
 
 [Analyse van de opdracht](https://github.com/TomDeeterink1/connect-your-tribe-profile-card/wiki/Analyseren)
